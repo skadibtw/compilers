@@ -95,7 +95,7 @@ namespace Lexer
                 case UnaryExpression unary:
                     VisitExpression(unary.Right);
                     break;
-                    
+
                 case ArrayExpression arrayExpr:
                     foreach (var expr in arrayExpr.Elements) VisitExpression(expr);
                     break;
